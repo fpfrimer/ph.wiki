@@ -20,7 +20,7 @@ A versão de 64 bits do Raspberry Pi OS é uma variante do sistema operacional q
 
 ## Configuração do Raspberry pi zero 2 w para o projeto
 
-O projeto utiliza um **Raspberry pi zero 2 w** para a aquisição de imagens e dados dos sensores, assim como um microcontrolador TIVA C series da Texas Instruments.
+O projeto utiliza um **Raspberry Pi zero 2 w** para a aquisição de imagens e dados dos sensores, assim como um Raspberry Pi pico.
 
 ## Sistema operacional
 
