@@ -8,6 +8,12 @@ O Raspberry Pi é uma série de computadores em placa única que vem em diferent
 
 O Raspberry Pi Zero 2 W é uma versão compacta e de baixo custo da família Raspberry Pi. Ele possui um processador ARM Cortex-A53 quad-core de 1 GHz e 512 MB de RAM LPDDR2. Embora seja menor em tamanho e capacidade de processamento em comparação com outros modelos de Raspberry Pi, ele ainda é bastante versátil e pode ser usado em projetos onde o espaço e o consumo de energia são fatores importantes.
 
+
+
+![SparkFun Electronics](https://upload.wikimedia.org/wikipedia/commons/b/b5/18713-Raspberry_Pi_Zero_2_W-04_%28cropped%29.jpg)
+<cite>SparkFun Electronics</cite>
+
+
 O Raspberry Pi Zero 2 W inclui conectividade sem fio, como Wi-Fi 802.11 b/g/n e Bluetooth 4.2 Low Energy (BLE). Além disso, ele possui um slot para cartão microSD, uma porta mini HDMI, uma porta micro USB para alimentação e outra para conexão de periféricos (por meio de um adaptador USB OTG), e um conector de 40 pinos GPIO não soldado. É importante notar que o Raspberry Pi Zero 2 W não possui uma porta Ethernet e nem conectores USB de tamanho padrão.
 
 São dispositivos ideais para projetos de IoT (Internet das Coisas), prototipagem rápida, aprendizado de programação e eletrônica, e outras aplicações que requerem computação embarcada de baixo custo.
